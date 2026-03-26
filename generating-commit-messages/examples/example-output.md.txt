@@ -1,0 +1,11 @@
+# Example Output Format
+
+**Option 1**
+`feat(loading): add skeleton loader state`
+
+**Option 2**
+`style(loading): adjust skeleton pulse animation duration`
+
+**Option 3**
+`refactor(loading): move skeleton component to separate directory`
+* *Explanation*: The component was growing too large and needed its own folder structure.
